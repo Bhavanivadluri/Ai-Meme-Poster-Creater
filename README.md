@@ -15,3 +15,11 @@ An AI-powered web application that generates memes and posters using templates a
 - Streamlit
 - Pillow
 - Hugging Face / Gemini API
+
+# AI Meme & Poster Creator
+
+## Live Demo
+https://ai-meme-poster-creater-fhzvopkvjn6kg8ga5bvz3e.streamlit.app/
+
+## GitHub Repository
+https://github.com/Bhavanivadluri/Ai-Meme-Poster-Creater
